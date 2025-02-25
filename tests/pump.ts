@@ -7,6 +7,5 @@ describe("pump", () => {
 
   const program = anchor.workspace.Pump as Program<Pump>;
   
-  const program = anchor.workspace.Pump as Program<Pump>;
 
 });
