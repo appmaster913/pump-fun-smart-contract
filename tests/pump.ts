@@ -6,5 +6,7 @@ describe("pump", () => {
   anchor.setProvider(anchor.AnchorProvider.env());
 
   const program = anchor.workspace.Pump as Program<Pump>;
+  
+  const program = anchor.workspace.Pump as Program<Pump>;
 
 });
